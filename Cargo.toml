@@ -1,0 +1,23 @@
+[package]
+name = "laravel-rust-scanner-guard-cloudflare"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Cloudflare denylist sink for laravel-rust-scanner-guard: keeps a Custom IP List in sync with the bans, blocked at the edge by a WAF rule"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare"
+keywords = ["laravel", "cloudflare", "waf", "security", "denylist"]
+
+[dependencies]
+hex = "0.4"
+laravel-rust = { version = "0.1.6", default-features = false }
+laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
+serde_json = "1"
+sha2 = "0.11"
+tokio = { version = "1", features = ["time"] }
+tracing = "0.1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.6", default-features = false, features = ["database-sqlite"] }
+laravel-rust-visitor-fingerprint = { git = "https://github.com/jeffersongoncalves/laravel-rust-visitor-fingerprint" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
