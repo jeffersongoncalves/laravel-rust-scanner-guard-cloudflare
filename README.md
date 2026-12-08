@@ -18,8 +18,8 @@ Rust port of [jeffersongoncalves/laravel-scanner-guard-cloudflare](https://githu
 
 ```toml
 [dependencies]
-laravel-rust-scanner-guard = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard" }
-laravel-rust-scanner-guard-cloudflare = { git = "https://github.com/jeffersongoncalves/laravel-rust-scanner-guard-cloudflare" }
+laravel-rust-scanner-guard = "0.2"
+laravel-rust-scanner-guard-cloudflare = "0.2"
 ```
 
 ```rust
